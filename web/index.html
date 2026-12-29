@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phân loại văn bản đến</title>
+<style>
+  :root { --muc: #1b2a3d; --phu: #55637a; --vien: #cfd8e3; --nen: #f4f6f9; --xanh: #24476f; --luc: #1e7f70; --do: #b23a2e; --vang: #8a5a06; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nen); color: var(--muc); font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; padding: 18px 28px; background: #fff; border-bottom: 1px solid var(--vien); }
+  h1 { margin: 0; font-size: 22px; }
+  #suc-khoe { font-variant-numeric: tabular-nums; }
+  #suc-khoe[data-tt="tot"] { color: var(--luc); }
+  #suc-khoe[data-tt="hong"] { color: var(--do); }
+  main { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 24px; max-width: 1120px; margin: 28px auto; padding: 0 28px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+  label { display: block; margin-bottom: 6px; font-weight: 600; }
+  textarea { width: 100%; min-height: 330px; padding: 14px; border: 1px solid var(--vien); border-radius: 6px; font: 15px/1.5 Consolas, monospace; resize: vertical; background: #fff; color: inherit; }
+  button { margin-top: 12px; padding: 11px 22px; border: 0; border-radius: 6px; background: var(--xanh); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  button:disabled { background: #8a97a8; cursor: wait; }
+  :focus-visible { outline: 3px solid #7fa7d6; outline-offset: 2px; }
+  #ra { padding: 20px 22px; border: 1px solid var(--vien); border-radius: 6px; background: #fff; min-height: 330px; }
+  dl { margin: 0; display: grid; gap: 14px; }
+  dt { color: var(--phu); font-size: 14px; }
+  dd { margin: 0; font-size: 18px; font-weight: 600; }
+  dd.dai { font-size: 16px; font-weight: 400; }
+  .bao { margin: 0 0 16px; padding: 10px 14px; border-radius: 6px; }
+  .bao.duyet { background: #eaf0f6; color: var(--xanh); }
+  .bao.xem { background: #fdf3df; color: var(--vang); }
+  .bao.loi { background: #fbe9e7; color: var(--do); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Phân loại văn bản đến</h1>
+  <span id="suc-khoe" role="status">Đang hỏi dịch vụ…</span>
+</header>
+<main>
+  <form id="phieu">
+    <label for="noi-dung">Nội dung văn bản</label>
+    <textarea id="noi-dung" required minlength="20" placeholder="Dán toàn văn một văn bản mẫu vào đây"></textarea>
+    <button id="gui">Phân loại</button>
+  </form>
+  <section id="ra" aria-live="polite">Kết quả hiện ở đây sau khi bấm Phân loại.</section>
+</main>
+<script>
+const o = (id) => document.getElementById(id);
+const NHAN = { loai_van_ban: "Loại văn bản", phong_xu_ly: "Phòng xử lý", muc_khan: "Mức khẩn", tom_tat: "Tóm tắt" };
+
+function bao(lop, chu) {
+  const p = document.createElement("p");
+  p.className = `bao ${lop}`;
+  p.textContent = chu;
+  return p;
+}
+
+function hien(ket_qua) {
+  const dl = document.createElement("dl");
+  for (const [ten, nhan] of Object.entries(NHAN)) {
+    const nhom = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
+    dt.textContent = nhan;
+    dd.textContent = ket_qua[ten];
+    if (ten === "tom_tat") dd.className = "dai";
+    nhom.append(dt, dd);
+    dl.append(nhom);
+  }
+  const nhac = ket_qua.nguon === "luat_du_phong"
+    ? bao("xem", "LLM chưa trả lời được. Đây là kết quả theo luật từ khóa, cần người xem lại.")
+    : bao("duyet", "Kết quả của LLM. Đối chiếu với văn bản gốc trước khi chuyển đi.");
+  o("ra").replaceChildren(nhac, dl);
+}
+
+o("phieu").addEventListener("submit", async (su_kien) => {
+  su_kien.preventDefault();
+  const bat_dau = Date.now();
+  const dem = () => { o("ra").textContent = `Đang phân loại, đã chờ ${Math.round((Date.now() - bat_dau) / 1000)} giây…`; };
+  dem();
+  const nhip = setInterval(dem, 1000);
+  o("gui").disabled = o("noi-dung").readOnly = true;   // chặn bấm hai lần và sửa văn bản khi đang chờ
+  try {
+    const tra_loi = await fetch("/phan-loai", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ noi_dung: o("noi-dung").value }),
+    });
+    const chu = await tra_loi.text();
+    clearInterval(nhip);
+    let than;
+    try { than = JSON.parse(chu); } catch { /* không phải JSON thì hiện nguyên văn ở dưới */ }
+    if (tra_loi.ok && than) return hien(than);
+    let loi_nhan = chu || `Dịch vụ trả về mã ${tra_loi.status} mà không kèm lời giải thích.`;
+    if (than) loi_nhan = typeof than.detail === "string" ? than.detail : "Nội dung gửi lên chưa hợp lệ.";
+    if (than?.ma_yeu_cau) loi_nhan += ` Mã yêu cầu: ${than.ma_yeu_cau}.`;
+    o("ra").replaceChildren(bao("loi", loi_nhan));
+  } catch {
+    clearInterval(nhip);
+    o("ra").replaceChildren(bao("loi", "Không kết nối được với dịch vụ."));
+  } finally {
+    o("gui").disabled = o("noi-dung").readOnly = false;
+  }
+});
+
+let lan_cuoi_tot = Date.now();
+async function hoi_suc_khoe() {
+  const muc = o("suc-khoe");
+  try {
+    const tra_loi = await fetch("/health", { signal: AbortSignal.timeout(1000), cache: "no-store" });
+    if (!tra_loi.ok) throw new Error();
+    lan_cuoi_tot = Date.now();
+    muc.dataset.tt = "tot";
+    muc.textContent = "Dịch vụ đang trả lời";
+  } catch {
+    muc.dataset.tt = "hong";
+    muc.textContent = `Dịch vụ không trả lời, đã ${Math.round((Date.now() - lan_cuoi_tot) / 1000)} giây`;
+  }
+  setTimeout(hoi_suc_khoe, 1000);
+}
+hoi_suc_khoe();
+</script>
+</body>
+</html>

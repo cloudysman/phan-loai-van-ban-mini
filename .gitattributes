@@ -1,0 +1,2 @@
+# Giữ dấu xuống dòng LF trên mọi máy, để văn bản mẫu và lệnh không đổi khi clone trên Windows.
+* text=auto eol=lf

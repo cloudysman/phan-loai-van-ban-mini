@@ -1,0 +1,185 @@
+{
+ "nguon": "Câu trả lời nguyên văn của Gemma 4 E2B (bản lượng tử hóa Q4_0, giấy phép Apache 2.0), chạy bằng llama.cpp chỉ với CPU, ghi ngày 29/12/2026.",
+ "cau_tra_loi": {
+  "6878fc55305b1a2d": {
+   "ma": "001",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"hỏa tốc\",\n  \"tom_tat\": \"Sở Hành chính đề nghị Trường Đại học Mẫu kích hoạt phương án phòng chống bão, bao gồm bố trí lực lượng trực ban và gia cố cơ sở, đồng thời yêu cầu gửi báo cáo nhanh trước 17 giờ.\"\n}",
+   "token_vao": 511,
+   "token_ra": 107
+  },
+  "098a37164ab88c75": {
+   "ma": "002",
+   "noi_dung": "{\n  \"loai_van_ban\": \"công văn\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"thượng khẩn\",\n  \"tom_tat\": \"Kho bạc Mẫu yêu cầu Trường Đại học Mẫu hoàn thiện chứng từ giải ngân và số liệu quyết toán kinh phí quý một trước ngày 27/03/2026.\"\n}",
+   "token_vao": 516,
+   "token_ra": 100
+  },
+  "fec13e19025f8e45": {
+   "ma": "003",
+   "noi_dung": "{\n  \"loai_van_ban\": \"công văn\",\n  \"phong_xu_ly\": \"Công tác sinh viên\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quỹ Hỗ trợ Sinh viên Mẫu đề nghị Trường Đại học Mẫu giới thiệu 20 sinh viên tốt để tham gia chiến dịch tình nguyện hỗ trợ học tập và phổ cập tin học cơ bản tại các xã vùng xa trong hè 2026.\"\n}",
+   "token_vao": 517,
+   "token_ra": 114
+  },
+  "01fb922e36d443e4": {
+   "ma": "004",
+   "noi_dung": "{\n  \"loai_van_ban\": \"quyết định\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quyết định ban hành Quy chế công tác văn thư, quản lý con dấu và sử dụng phòng họp năm 2026 của Trường Đại học Mẫu.\"\n}",
+   "token_vao": 532,
+   "token_ra": 92
+  },
+  "7f501f51ff9453b7": {
+   "ma": "005",
+   "noi_dung": "{\n  \"loai_van_ban\": \"quyết định\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quyết định công nhận tốt nghiệp đại học hệ chính quy đợt một năm 2026 cho 186 sinh viên theo danh sách kèm theo.\"\n}",
+   "token_vao": 551,
+   "token_ra": 93
+  },
+  "682f029b44f7fe45": {
+   "ma": "006",
+   "noi_dung": "{\n  \"loai_van_ban\": \"quyết định\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quyết định ban hành Quy chế chi tiêu nội bộ, định mức thanh toán giờ giảng, chế độ công tác phí và khung thu học phí năm 2026 của Trường Đại học Mẫu.\"\n}",
+   "token_vao": 534,
+   "token_ra": 100
+  },
+  "98dc1fe208d36553": {
+   "ma": "007",
+   "noi_dung": "{\n  \"loai_van_ban\": \"quyết định\",\n  \"phong_xu_ly\": \"Khoa học công nghệ\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quyết định phê duyệt mười hai đề tài nghiên cứu khoa học cấp cơ sở đợt một năm 2026, giao nhiệm vụ hướng dẫn và quản lý tiến độ cho Phòng Khoa học công nghệ.\"\n}",
+   "token_vao": 557,
+   "token_ra": 106
+  },
+  "876c8160d7aeebf4": {
+   "ma": "008",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Trường Đại học Mẫu thông báo lịch nghỉ lễ, hướng dẫn công tác bảo đảm an ninh trật tự và phân công trực bảo vệ trong dịp lễ mẫu năm 2026.\"\n}",
+   "token_vao": 533,
+   "token_ra": 98
+  },
+  "46da2b31cd04fee3": {
+   "ma": "009",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"khẩn\",\n  \"tom_tat\": \"Trường Đại học Mẫu thông báo điều chỉnh lịch thi kết thúc học phần và chuyển phòng thi do sự cố điện tại giảng đường B mẫu sang khu giảng đường C mẫu.\"\n}",
+   "token_vao": 529,
+   "token_ra": 94
+  },
+  "76a88614b5ae5f5d": {
+   "ma": "010",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Trường Đại học Mẫu thông báo thời hạn nộp học phí học kỳ hai năm 2026 và quy trình đối chiếu biên lai thanh toán cho sinh viên.\"\n}",
+   "token_vao": 521,
+   "token_ra": 94
+  },
+  "11b673c15962e7af": {
+   "ma": "011",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Khoa học công nghệ\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Viện Nghiên cứu Mẫu thông báo mời giảng viên và nhóm nghiên cứu Trường Đại học Mẫu gửi bài tóm tắt hội thảo khoa học công nghệ ứng dụng năm 2026.\"\n}",
+   "token_vao": 536,
+   "token_ra": 101
+  },
+  "135f64cc747a1672": {
+   "ma": "012",
+   "noi_dung": "{\n  \"loai_van_ban\": \"tờ trình\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Phòng Hành chính trình Hiệu trưởng đề xuất sắp xếp lại phòng làm việc và bổ sung tủ hồ sơ văn thư do thiếu không gian và hết tủ.\"\n}",
+   "token_vao": 501,
+   "token_ra": 90
+  },
+  "d34a33353509d960": {
+   "ma": "013",
+   "noi_dung": "{\n  \"loai_van_ban\": \"tờ trình\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"khẩn\",\n  \"tom_tat\": \"Phòng Tài chính Mẫu trình Hiệu trưởng phê duyệt tạm ứng kinh phí thanh toán tiền điện nước tháng tư và thù lao giảng dạy để đảm bảo đúng hạn.\"\n}",
+   "token_vao": 517,
+   "token_ra": 93
+  },
+  "0a2d4c2c42968e02": {
+   "ma": "014",
+   "noi_dung": "{\n  \"loai_van_ban\": \"tờ trình\",\n  \"phong_xu_ly\": \"Công tác sinh viên\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Tờ trình này xin Hiệu trưởng phê duyệt danh sách 84 sinh viên nhận học bổng khuyến khích học tập học kỳ một năm 2026.\"\n}",
+   "token_vao": 531,
+   "token_ra": 95
+  },
+  "17415c4c8f01715b": {
+   "ma": "015",
+   "noi_dung": "{\n  \"loai_van_ban\": \"kế hoạch\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Văn bản này là kế hoạch tổ chức tuyển sinh đại học chính quy và nhập học năm 2026, quy định rõ tiến độ thực hiện và phân công nhiệm vụ cho Phòng Đào tạo.\"\n}",
+   "token_vao": 528,
+   "token_ra": 101
+  },
+  "c2aaff38b5637ad9": {
+   "ma": "016",
+   "noi_dung": "{\n  \"loai_van_ban\": \"kế hoạch\",\n  \"phong_xu_ly\": \"Công tác sinh viên\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Kế hoạch tổ chức tuần sinh hoạt công dân, đánh giá điểm rèn luyện và kiểm tra ký túc xá năm 2026 với các nội dung và thời gian cụ thể.\"\n}",
+   "token_vao": 555,
+   "token_ra": 100
+  },
+  "f3dc2fbd7b0df6d6": {
+   "ma": "017",
+   "noi_dung": "{\n  \"loai_van_ban\": \"kế hoạch\",\n  \"phong_xu_ly\": \"Khoa học công nghệ\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Kế hoạch triển khai nghiên cứu khoa học, đăng ký sáng chế và chuyển giao công nghệ năm 2026 với các nhiệm vụ tập huấn, rà soát đề tài và tổ chức ngày hội kết nối doanh nghiệp.\"\n}",
+   "token_vao": 523,
+   "token_ra": 107
+  },
+  "fa58e432c0ccedea": {
+   "ma": "018",
+   "noi_dung": "{\n  \"loai_van_ban\": \"báo cáo\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Phòng Tài chính báo cáo tình hình thực hiện dự toán thu chi và thanh quyết toán kinh phí quý một năm 2026, đồng thời kiến nghị các đơn vị nộp hồ sơ dự toán quý hai sớm.\"\n}",
+   "token_vao": 530,
+   "token_ra": 104
+  },
+  "d837c80d9c6ccf38": {
+   "ma": "019",
+   "noi_dung": "{\n  \"loai_van_ban\": \"báo cáo\",\n  \"phong_xu_ly\": \"Công tác sinh viên\",\n  \"muc_khan\": \"thượng khẩn\",\n  \"tom_tat\": \"Báo cáo sự cố mất nước sinh hoạt tại hai dãy nhà ký túc xá và phương án hỗ trợ sinh viên nội trú sau khi ống cấp nước chính bị vỡ.\"\n}",
+   "token_vao": 531,
+   "token_ra": 98
+  },
+  "29ddd463fee7ecf2": {
+   "ma": "020",
+   "noi_dung": "{\n  \"loai_van_ban\": \"báo cáo\",\n  \"phong_xu_ly\": \"Khoa học công nghệ\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Phòng KHCN Mẫu báo cáo kết quả hoạt động nghiên cứu khoa học và công bố bài báo quý một năm 2026, bao gồm tiến độ đề tài, công bố bài báo và trọng tâm quý hai.\"\n}",
+   "token_vao": 532,
+   "token_ra": 107
+  },
+  "b583387dd93fc883": {
+   "ma": "021",
+   "noi_dung": "{\n  \"loai_van_ban\": \"công văn\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Sở Đào tạo Mẫu đề nghị Trường Đại học Mẫu rà soát lịch thi và giảng dạy học kỳ hai năm 2026 theo khung thời gian đã áp dụng, đồng thời có yêu cầu cụ thể về lịch thực hành và chấm khóa luận.\"\n}",
+   "token_vao": 531,
+   "token_ra": 113
+  },
+  "7bd93813bbe6f378": {
+   "ma": "022",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"thượng khẩn\",\n  \"tom_tat\": \"Ban Quản lý Cơ sở Mẫu đề nghị Trường Đại học Mẫu khẩn trương rà soát và thực hiện các công tác chuẩn bị phòng họp, lễ tân, phương tiện phục vụ đoàn công tác cụm cơ sở mẫu cuối tháng ba.\"\n}",
+   "token_vao": 524,
+   "token_ra": 111
+  },
+  "416b852c28f842b8": {
+   "ma": "023",
+   "noi_dung": "{\n  \"loai_van_ban\": \"công văn\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Trung tâm Chuyển giao Mẫu đề nghị Trường Đại học Mẫu cử nhóm chuyên môn hoàn thiện hồ sơ nghiên cứu ứng dụng cảm biến môi trường và gửi trước ngày 10/05/2026.\"\n}",
+   "token_vao": 526,
+   "token_ra": 105
+  },
+  "2d13f9451d5693d2": {
+   "ma": "024",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Công tác sinh viên\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Thông báo kế hoạch tiếp nhận hồ sơ đăng ký lưu trú tại ký túc xá và xét hỗ trợ sinh viên nội trú học kỳ hai, nêu rõ đối tượng ưu tiên và thời hạn nộp hồ sơ.\"\n}",
+   "token_vao": 703,
+   "token_ra": 103
+  },
+  "5568d3d4c40e2302": {
+   "ma": "025",
+   "noi_dung": "{\n  \"loai_van_ban\": \"tờ trình\",\n  \"phong_xu_ly\": \"Khoa học công nghệ\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Tờ trình đề nghị Hiệu trưởng phê duyệt tổ chức Hội nghị học thuật 2026 và nghiệm thu năm đề tài nghiên cứu của giảng viên trẻ.\"\n}",
+   "token_vao": 543,
+   "token_ra": 94
+  },
+  "2348d975deb004ac": {
+   "ma": "026",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Thông báo về kinh phí và phương thức thanh toán học bổng năm 2026, giao nhiệm vụ cho trường đại học về tiêu chuẩn và tuyển chọn người nhận.\"\n}",
+   "token_vao": 527,
+   "token_ra": 94
+  },
+  "6b772e94110e535f": {
+   "ma": "027",
+   "noi_dung": "{\n  \"loai_van_ban\": \"quyết định\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Quyết định phê duyệt cập nhật chương trình đào tạo và chuẩn đầu ra ngành kỹ thuật dữ liệu mẫu, bao gồm bổ sung học phần thực hành và điều chỉnh đồ án tốt nghiệp.\"\n}",
+   "token_vao": 536,
+   "token_ra": 96
+  },
+  "7c1d8b9a1819a817": {
+   "ma": "028",
+   "noi_dung": "{\n  \"loai_van_ban\": \"thông báo\",\n  \"phong_xu_ly\": \"Hành chính\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Trung tâm Lưu trữ Mẫu gửi hướng dẫn và đề nghị Trường Đại học Mẫu rà soát, phân loại hồ sơ và gửi bảng thống kê về trước ngày 30/05/2026.\"\n}",
+   "token_vao": 518,
+   "token_ra": 103
+  },
+  "d04cd7a5c34d3ab7": {
+   "ma": "029",
+   "noi_dung": "{\n  \"loai_van_ban\": \"kế hoạch\",\n  \"phong_xu_ly\": \"Đào tạo\",\n  \"muc_khan\": \"thường\",\n  \"tom_tat\": \"Kế hoạch đánh giá kết quả học kỳ một và triển khai các hoạt động đào tạo, phân công giảng dạy, và lịch thi cho học kỳ hai năm 2026.\"\n}",
+   "token_vao": 539,
+   "token_ra": 96
+  },
+  "655d10cd418d4f83": {
+   "ma": "030",
+   "noi_dung": "{\n  \"loai_van_ban\": \"công văn\",\n  \"phong_xu_ly\": \"Tài chính\",\n  \"muc_khan\": \"khẩn\",\n  \"tom_tat\": \"Sở Tài chính Mẫu yêu cầu Trường Đại học Mẫu rà soát chứng từ và hoàn thiện bảng đối chiếu dự toán kinh phí tạm ứng quý I/2026 để kịp tổng hợp quyết toán.\"\n}",
+   "token_vao": 616,
+   "token_ra": 102
+  }
+ }
+}

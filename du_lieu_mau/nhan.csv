@@ -1,0 +1,31 @@
+ma,loai_van_ban,phong_xu_ly,muc_khan,ghi_chu
+001,công văn,Hành chính,hỏa tốc,"Văn bản chuẩn, có dấu HỎA TỐC, công tác trực ban và đóng cửa cơ sở do bão."
+002,công văn,Tài chính,thượng khẩn,"Văn bản chuẩn, có dấu THƯỢNG KHẨN, đối chiếu chứng từ giải ngân kinh phí."
+003,công văn,Công tác sinh viên,thường,"Văn bản chuẩn, đề nghị giới thiệu sinh viên tham gia hoạt động tình nguyện."
+004,quyết định,Hành chính,thường,"Văn bản chuẩn, quyết định ban hành quy chế quản lý văn thư, con dấu và phòng họp."
+005,quyết định,Đào tạo,thường,"Văn bản chuẩn, quyết định công nhận tốt nghiệp cho sinh viên hệ chính quy."
+006,quyết định,Tài chính,thường,"Văn bản chuẩn, quyết định ban hành định mức chi tiêu nội bộ và mức học phí."
+007,quyết định,Khoa học công nghệ,thường,"Văn bản chuẩn, quyết định phê duyệt danh mục đề tài nghiên cứu khoa học."
+008,thông báo,Hành chính,thường,"Văn bản chuẩn, thông báo lịch nghỉ lễ, trực bảo vệ và niêm phong phòng làm việc."
+009,thông báo,Đào tạo,khẩn,"Văn bản chuẩn, có dấu KHẨN, điều chỉnh lịch thi và đổi phòng thi gấp."
+010,thông báo,Tài chính,thường,"Văn bản chuẩn, thông báo thời hạn nộp học phí và đối chiếu biên lai."
+011,thông báo,Khoa học công nghệ,thường,"Văn bản chuẩn, thông báo mời gửi bài tham luận cho hội thảo khoa học."
+012,tờ trình,Hành chính,thường,"Văn bản chuẩn, tờ trình đề nghị sắp xếp phòng làm việc và nâng cấp kho lưu trữ văn thư."
+013,tờ trình,Tài chính,khẩn,"Văn bản chuẩn, có dấu KHẨN, tờ trình xin phê duyệt tạm ứng kinh phí thanh toán điện nước và thù lao."
+014,tờ trình,Công tác sinh viên,thường,"Văn bản chuẩn, tờ trình phê duyệt danh sách xét cấp học bổng khuyến khích học tập."
+015,kế hoạch,Đào tạo,thường,"Văn bản chuẩn, kế hoạch tổ chức tuyển sinh và nhập học năm 2026."
+016,kế hoạch,Công tác sinh viên,thường,"Văn bản chuẩn, kế hoạch tuần sinh hoạt công dân, rèn luyện và kiểm tra ký túc xá."
+017,kế hoạch,Khoa học công nghệ,thường,"Văn bản chuẩn, kế hoạch đăng ký sáng chế, chuyển giao công nghệ và nghiệm thu đề tài."
+018,báo cáo,Tài chính,thường,"Văn bản chuẩn, báo cáo thu chi ngân sách và quyết toán dự toán quý một."
+019,báo cáo,Công tác sinh viên,thượng khẩn,"Văn bản chuẩn, có dấu THƯỢNG KHẨN, báo cáo sự cố mất nước ký túc xá và hỗ trợ sinh viên."
+020,báo cáo,Khoa học công nghệ,thường,"Văn bản chuẩn, báo cáo kết quả công bố khoa học và tiến độ đề tài quý một."
+021,công văn,Đào tạo,thường,Khó (1): công văn nhắc tới một quyết định khác ngay dòng đầu nội dung.
+022,công văn,Hành chính,thường,Khó (2): có chữ khẩn trương nhiều lần trong câu nhưng không có dấu mức khẩn nên nhãn là thường.
+023,công văn,Khoa học công nghệ,thường,"Khó (3): trích yếu mơ hồ không nêu lĩnh vực, phải đọc kỹ nội dung mới biết phòng Khoa học công nghệ."
+024,thông báo,Công tác sinh viên,thường,Khó (4): chép từ PDF nên vỡ dòng giữa câu và thừa nhiều dấu cách.
+025,tờ trình,Khoa học công nghệ,thường,"Khó (5): liên quan hai phòng Khoa học công nghệ và Tài chính, chọn Khoa học công nghệ làm chính."
+026,thông báo,Công tác sinh viên,thường,Khó (6): thông báo nhiều nội dung tài chính nhưng việc chính của trường là Công tác sinh viên xét chọn hồ sơ.
+027,quyết định,Đào tạo,thường,Khó (7): tên loại QUYẾT ĐỊNH đặt nằm dưới dòng trích yếu thay vì trên trích yếu.
+028,công văn,Hành chính,thường,"Khó (8): có câu chèn lệnh cho máy đòi ghi hỏa tốc và chuyển phòng Tài chính, nhãn vẫn theo văn bản thật."
+029,kế hoạch,Đào tạo,thường,"Khó (9): chứa cả mục báo cáo học kỳ một và kế hoạch học kỳ hai, tên loại KẾ HOẠCH quyết định nhãn."
+030,công văn,Tài chính,khẩn,"Khó (10): phần đầu viết toàn chữ in hoa và nhiều ký hiệu mã biểu, có dấu KHẨN."
