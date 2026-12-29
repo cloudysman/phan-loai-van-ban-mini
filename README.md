@@ -4,7 +4,7 @@ Dịch vụ nhỏ nhận một văn bản hành chính, nhờ mô hình ngôn ng
 
 Dự án dùng để học triển khai và vận hành. Trong đó có sẵn một nhà cung cấp LLM giả, các bản dịch vụ đang hỏng và một công cụ tự chấm, nên có thể dựng lại sự cố rồi sửa ngay trên máy cá nhân: không cần khóa API, không cần mạng, không tốn tiền.
 
-Mã nguồn được viết từ đầu cho khóa học Triển khai và vận hành hệ thống AI của Trung tâm Đào tạo AI chuyên sâu (CAAITE), Học viện Công nghệ Bưu chính Viễn thông. Ba mươi văn bản mẫu đều do người soạn khóa học viết ra; tên đơn vị, tên người và số liệu trong đó không có thật. Học liệu đi kèm là chương 3, ở Buổi 3 của khóa học trên courses.ptitai.org.
+Mã nguồn được viết từ đầu cho khóa học Triển khai và vận hành hệ thống AI của Trung tâm Đào tạo AI Chuyên sâu (CAAITE), Học viện Công nghệ Bưu chính Viễn thông. Ba mươi văn bản mẫu đều do người soạn khóa học viết ra; tên đơn vị, tên người và số liệu trong đó không có thật. Học liệu đi kèm là chương 3, ở Buổi 3 của khóa học trên courses.ptitai.org.
 
 ## Cài đặt
 
